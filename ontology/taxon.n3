@@ -1,0 +1,56 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix po: <http://purl.obolibrary.org/obo/PO_> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/lolium-perenne>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Lolium perenne L." ;
+    dwc:vernacularName "Perennial Ryegrass" ;
+    dwc:family "Poaceae" ;
+    dwc:order "Poales" ;
+    dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2892858> ;
+    ecopunk:gbifUsageKey "2706241"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "16365"^^xsd:integer ;
+    ecopunk:domesticationStatus "naturalised" ;
+    ecopunk:photosyntheticPathway "C3" ;
+    ecopunk:fireResponse "facultative_seeder" ;
+    ecopunk:maxHeightM "0.5"^^xsd:double ;
+    ecopunk:rootDepthM "0.4"^^xsd:double ;
+    ecopunk:leafMassPerAreaGm2 "48.0"^^xsd:double ;
+    ecopunk:leafDryMatterContentMgG "240.0"^^xsd:double ;
+    ecopunk:leafNitrogenMgG "28.5"^^xsd:double ;
+    ecopunk:seedDryMassMg "2.05"^^xsd:double ;
+    prov:wasDerivedFrom <https://doi.org/10.1038/s41597-021-01006-6> , <https://id.biodiversity.org.au/node/apni/2892858> .
+
+<https://ecopunk.org/entity/taxa/ovis-aries> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/lolium-perenne> .
+<https://ecopunk.org/entity/taxa/macropus-giganteus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/lolium-perenne> .
+<https://ecopunk.org/entity/taxa/gallus-gallus-domesticus> ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/lolium-perenne> .
+
+# Responsive Cross-Entity Environmental Rules (SLG-VM N3Logic)
+{
+    ?actor ecopunk:overlapsCanopyVolume ?inst .
+    ?inst ecopunk:taxon <https://ecopunk.org/entity/taxa/lolium-perenne> .
+} => {
+    ?inst ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/lolium-perenne#morph_walkthrough_parting> ;
+          ecopunk:emitsTopic <https://ecopunk.org/topic/foliage_parted> .
+} .
+
+{
+    ?grazer ecopunk:canGrazeTaxon <https://ecopunk.org/entity/taxa/lolium-perenne> ;
+            ecopunk:bitesInstance ?inst .
+    ?inst ecopunk:taxon <https://ecopunk.org/entity/taxa/lolium-perenne> .
+} => {
+    ?inst ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/lolium-perenne#morph_grazed_defoliation> ;
+          ecopunk:schedulesThermalTimeRegrowth true .
+} .
+
+{
+    ?inst ecopunk:taxon <https://ecopunk.org/entity/taxa/lolium-perenne> ;
+          ecopunk:plantedOnSlopedTerrain ?cell .
+} => {
+    ?inst ecopunk:enforcesSubterraneanRootBoundaryIK <https://ecopunk.org/entity/taxa/lolium-perenne#joint_root_tip> .
+} .

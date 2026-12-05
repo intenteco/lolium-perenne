@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-lolium-perenne",
+      "url": "https://id.biodiversity.org.au/node/apni/2892858",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Lolium perenne"
+    },
+    {
+      "id": "gbif-lolium-perenne",
+      "url": "https://www.gbif.org/species/2706241",
+      "kind": "page",
+      "title": "GBIF - Lolium perenne L."
+    },
+    {
+      "id": "ala-lolium-perenne",
+      "url": "https://bie.ala.org.au/search?q=Lolium+perenne",
+      "kind": "page",
+      "title": "ALA species page search - Lolium perenne"
+    },
+    {
+      "id": "vicflora-lolium-perenne",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Lolium+perenne",
+      "kind": "page",
+      "title": "VicFlora - Lolium perenne"
+    },
+    {
+      "id": "plantnet-lolium-perenne",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Lolium+perenne",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Lolium perenne"
+    },
+    {
+      "id": "austraits-lolium-perenne",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-lolium-perenne",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Lolium%20perenne%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}
