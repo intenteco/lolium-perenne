@@ -1,13 +1,13 @@
 ---
 "@context":
-  "@vocab": "https://qualiadb.org/schema/q42#"
-  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  "@vocab": "https://ns.civics.au/qualiadb/schema/q42#"
+  ecopunk: "https://ns.civics.au/ecopunk/ontology/biosphere#"
   dwc: "http://rs.tdwg.org/dwc/terms/"
   po: "http://purl.obolibrary.org/obo/PO_"
   qudt: "http://qudt.org/schema/qudt/"
   unit: "http://qudt.org/vocab/unit/"
   dct: "http://purl.org/dc/terms/"
-"@id": "https://ecopunk.org/entity/taxa/lolium-perenne"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/lolium-perenne"
 "@type":
   - "HypermediaAssetManifest"
   - "SpeciesEmbodiment"
@@ -25,7 +25,7 @@ fiction: false
 quality_profile: "production16"
 export_ai_tools: true
 dct:creator: "Timothy Charles Holborn"
-dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+dct:license: "CC-BY-NC-ND-4.0"
 biodiversity_identifiers:
   scientific_name: "Lolium perenne L."
   family: "Poaceae"
@@ -85,3 +85,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:caa067f38dd2c37f77e369bfe58eec9fbe6641d87a0053be0ffe6eb325911565"
   pre_upgrade_sha256: "caa067f38dd2c37f77e369bfe58eec9fbe6641d87a0053be0ffe6eb325911565"
+
+spatial_boundaries:
+  aabb_min_m: [-0.2446, -0.3888, -0.2048]
+  aabb_max_m: [0.2581, 0.5101, 0.2559]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

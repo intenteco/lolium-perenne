@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 178320,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\lolium-perenne-16g-20261120-225821-322-8a01f7\\lolium-perenne.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/lolium-perenne-16g-20261120-225821-322-8a01f7/lolium-perenne.10d",
     "sha256": "0694f4fa6a360d2bca9dfcd7d3ccadf4ffa6f92e3537d06bf89762e824bd5148"
   },
   "textures": {

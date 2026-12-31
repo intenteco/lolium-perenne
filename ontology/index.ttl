@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:lolium-perenne:> .
 
 qualia:lolium_perenne a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:lolium_perenne> , <did:q42:taxon:lolium-perenne> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:lolium_perenne> , <did:q42:taxon:lolium-perenne> ;
     dct:title "Lolium perenne L. (Perennial Ryegrass) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;

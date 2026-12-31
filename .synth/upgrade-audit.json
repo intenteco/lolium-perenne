@@ -1,7 +1,7 @@
 {
   "slug": "lolium-perenne",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\lolium-perenne",
+  "local_path": "<workspace>\eco-intent\\lolium-perenne",
   "target_github_repo": "https://github.com/intenteco/lolium-perenne",
   "family_id": "flora_groundcover_herb",
   "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",

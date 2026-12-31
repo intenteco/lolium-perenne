@@ -16,7 +16,7 @@
 @prefix organ: <urn:qualia:taxon:lolium_perenne:organ:> .
 
 qualia:lolium_perenne a dwc:Taxon ;
-    owl:sameAs <did:q42:taxon:lolium_perenne> , <did:q42:taxon:lolium-perenne> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:lolium_perenne> , <did:q42:taxon:lolium-perenne> ;
     rdfs:label "Perennial Ryegrass"@en , "Lolium perenne L."@la ;
     dwc:kingdom "Plantae" ;
     dwc:scientificName "Lolium perenne L." ;
@@ -31,7 +31,7 @@ qualia:lolium_perenne a dwc:Taxon ;
     q42:morphologyStatus "registry-estimate-unverified" ;
     dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2892858> ;
     q42:alaMatch "Lolium perenne [species/exactMatch/None]" ;
-    owl:sameAs <https://www.gbif.org/species/2706241> ;
+    qualia:hasQualifiedIdentifier <https://www.gbif.org/species/2706241> ;
     q42:alaOccurrenceRecords "16365"^^xsd:integer ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "New South Wales" ; q42:count "7841"^^xsd:integer ] ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "Victoria" ; q42:count "5670"^^xsd:integer ] ;
